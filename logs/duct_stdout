@@ -1,0 +1,78 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002030 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F29/sub-F29_ses-FOF-F29-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F29/sub-F29_ses-FOF-F29-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F29/sub-F29_ses-FOF-F29-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F28/sub-F28_ses-FOF-F28-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F28/sub-F28_ses-FOF-F28-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F28/sub-F28_ses-FOF-F28-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F30/sub-F30_ses-FOF-F30-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F30/sub-F30_ses-FOF-F30-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F34/sub-F34_ses-FOF-F34-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F35/sub-F35_ses-FOF-F35-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F35/sub-F35_ses-FOF-F35-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F34/sub-F34_ses-FOF-F34-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F30/sub-F30_ses-FOF-F30-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F34/sub-F34_ses-FOF-F34-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F37/sub-F37_ses-FOF-F37-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F36/sub-F36_ses-FOF-F36-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F35/sub-F35_ses-FOF-F35-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F37/sub-F37_ses-FOF-F37-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F36/sub-F36_ses-FOF-F36-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F37/sub-F37_ses-FOF-F37-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F36/sub-F36_ses-FOF-F36-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F38/sub-F38_ses-FOF-F38-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F40/sub-F40_ses-FOF-F40-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F40/sub-F40_ses-FOF-F40-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F38/sub-F38_ses-FOF-F38-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F41/sub-F41_ses-FOF-F41-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F40/sub-F40_ses-FOF-F40-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F48/sub-F48_ses-FOF-F48-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F41/sub-F41_ses-FOF-F41-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F38/sub-F38_ses-FOF-F38-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F53/sub-F53_ses-FOF-F53-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F53/sub-F53_ses-FOF-F53-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F53/sub-F53_ses-FOF-F53-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F54/sub-F54_ses-FOF-F54-1D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F54/sub-F54_ses-FOF-F54-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F54/sub-F54_ses-FOF-F54-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F41/sub-F41_ses-FOF-F41-2D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F48/sub-F48_ses-FOF-F48-3D_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002030/sub-F48/sub-F48_ses-FOF-F48-2D_behavior+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 39)
+Registered 39 of 39 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002030 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/002030/002030/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002030/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
